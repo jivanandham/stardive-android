@@ -1,0 +1,10 @@
+Stardive for Android
+A port of Stardive (https://github.com/DanielOu1208/stardive), copyright 2026 Daniel Ou,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The agent loop, risk gate, screen-trust rules, action-line format and its parser are
+translated from Stardive's Swift sources in Core/. iCTRL and Soniox are not used: phone
+control is an Android AccessibilityService and speech uses Android's SpeechRecognizer.
+
+On-device inference uses LiteRT-LM by Google (Apache License, Version 2.0). Models such as
+Gemma are downloaded separately and are covered by their own terms.

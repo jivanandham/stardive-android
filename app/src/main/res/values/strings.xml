@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stardive</string>
+    <string name="accessibility_description">Lets Stardive read the screen and tap, type and swipe for you when you speak an instruction. A model decides the actions and runs on this phone. It can do anything you can do by touching the screen, so only turn this on if you will watch it work.</string>
+</resources>
